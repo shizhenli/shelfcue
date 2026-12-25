@@ -6,7 +6,7 @@
   "tagline": "School & Theatre Prop Cupboard Photo Inventory",
   "siteUrl": "https://shelfcue.github.io",
   "basePath": "",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-46WBQ88YC9",
   "priceUsd": 19,
   "checkoutUrl": "https://www.creem.io/payment/prod_68SXkke56zMgAoZOf1BUKR",
   "supportEmail": "lshizhen56@gmail.com",
@@ -1926,5 +1926,7 @@
   "guides": [
     "prop-cupboard-photo-inventory",
     "prop-loan-deposit-build-rent"
-  ]
+  ],
+  "ga4PropertyId": "571618927",
+  "gscVerification": "9umnhZiKDB9FhoJ5s39AcPWC6lGtesngOYpNX484Cco"
 }
