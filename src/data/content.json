@@ -1,0 +1,1930 @@
+{
+  "slug": "shelfcue",
+  "siteId": "G11-shelfcue",
+  "brandName": "ShelfCue",
+  "designVariant": "studio-calm",
+  "tagline": "School & Theatre Prop Cupboard Photo Inventory",
+  "siteUrl": "https://shelfcue.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_68SXkke56zMgAoZOf1BUKR",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Local Prop Photo Catalog Kit",
+  "productShortName": "Prop Photo Catalog Kit",
+  "serviceOnly": false,
+  "niche": "School and theatre prop-cupboard administrators",
+  "hero": {
+    "eyebrow": "Photo-led prop inventory for school and theatre cupboards",
+    "titleHtml": "Every prop photographed, tagged and found — <em>before the next load-in.</em>",
+    "lead": "ShelfCue turns a crowded prop cupboard into a searchable photo catalog with rack and bin codes, loan tracking and build-or-rent costs — so the director's next request takes one look, not a full afternoon of digging.",
+    "primaryCta": "Try the free shelf capacity planner",
+    "secondaryCta": "Get the $19 prop catalog kit",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Made for school and community theatre",
+      "Workbook works offline"
+    ],
+    "chip": "Made for prop cupboards and drama departments",
+    "badgeLabel": "Sample prop cupboard",
+    "badgeValue": "148",
+    "badgeNote": "props in 36 bins · 94% photo coverage",
+    "heroAlt": "Theatre prop cupboard with labelled bins, photo cards and a loan clipboard"
+  },
+  "seo": {
+    "homeTitle": "Prop Cupboard Inventory & Theatre Prop Calculators | ShelfCue",
+    "homeDescription": "Free calculators for school and theatre prop cupboards: plan shelf and bin capacity, track prop loan deposits, compare build vs rent and generate rack and bin tags — plus a $19 offline photo catalog kit.",
+    "proKitTitle": "ShelfCue Local Prop Photo Catalog Kit — $19 Offline Inventory Workbook",
+    "proKitDescription": "Catalog every prop with a photo, rack and bin code, condition note, loan record and build-or-rent cost. Four linked worksheets for a school or theatre prop cupboard. One-time $19.",
+    "guidesTitle": "Prop Cupboard Inventory & Theatre Prop Management Guides | ShelfCue",
+    "guidesDescription": "Practical guides for school and theatre prop cupboards: build a photo inventory, label racks and bins, track loans and decide when to build or rent a prop."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to run a prop cupboard",
+    "title": "From “I know it is in here somewhere” to a labeled bin and a photo.",
+    "lead": "School and community theatre prop cupboards are small museums without a curator. Things disappear between shows, loans go home with the wrong person, and the same prop gets built twice because nobody can find the first one. ShelfCue gives every item a photo, a code and a record.",
+    "beforeTag": "Before ShelfCue",
+    "beforeTitle": "Digging, double-buying, losing track.",
+    "beforeLead": "The cupboard has everything and nothing. Bins are unlabeled, photos live on someone's phone, and the build crew finds out the prop already existed after buying materials.",
+    "beforeItems": [
+      "Props stored in unlabeled boxes with no photo or shelf reference.",
+      "Loans tracked in a text message that gets buried by the next show.",
+      "Build-vs-rent decisions made from memory instead of a cost comparison.",
+      "No condition notes, so damaged items return to the cupboard unnoticed."
+    ],
+    "afterTag": "With ShelfCue",
+    "afterTitle": "Photographed, coded, returned.",
+    "afterLead": "You photograph each prop, assign a rack-shelf-bin code, log condition and loans, and check build-or-rent costs before the next build day.",
+    "afterItems": [
+      "A photo catalog with category, description, rack code and bin location.",
+      "Standardized rack, shelf and bin tags that make shelving and returns fast.",
+      "Loan records with deposit, due date, condition and return notes.",
+      "A build-vs-rent comparison that shows when making the prop pays off across uses."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Local Prop Photo Catalog Workbook",
+        "description": "Four linked worksheets: Prop Register, Photo & Condition, Loans & Deposits and Build vs Rent.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "CSV",
+        "title": "Prop & Bin Starter",
+        "description": "Editable rows for prop name, category, rack code, bin, condition and photo filename.",
+        "file": ".csv"
+      },
+      {
+        "icon": "PDF",
+        "title": "Prop Cupboard Tag Sheet",
+        "description": "Printable rack, shelf and bin labels plus a loan receipt slip for the cupboard door.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Prop Capacity & Cost Formula Card",
+        "description": "A one-page reference for bin capacity, loan deposits, build-vs-rent payback and tag codes.",
+        "file": "PDF"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Workbook preview",
+    "title": "See the prop catalog before you buy it.",
+    "lead": "Click through the four worksheets. This is the same formula-linked structure you get in the Local Prop Photo Catalog Kit — built for a cupboard run by a volunteer, a teacher or a stage manager.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "One cupboard, one catalog, one place to look.",
+    "sideLead": "Start with the prop register, attach photo and condition notes, track loans and check build-versus-rent before the next build day.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: a prop starter CSV, a printable tag and loan slip sheet and a one-page capacity and cost formula card.",
+    "imageAlt": "Illustrated preview of the ShelfCue prop photo catalog workbook with four tabs",
+    "tabs": [
+      {
+        "key": "register",
+        "label": "Prop Register",
+        "sheetTitle": "Prop_Register.xlsx · Main Cupboard · Fall 2026",
+        "columns": [
+          "Prop",
+          "Category",
+          "Rack code",
+          "Bin",
+          "Condition"
+        ],
+        "numericCols": [],
+        "rows": [
+          [
+            "Brass oil lamp",
+            "Lighting",
+            "R02-S01-B04",
+            "04",
+            "Good"
+          ],
+          [
+            "Vintage rotary phone",
+            "Hand props",
+            "R01-S03-B02",
+            "02",
+            "Good"
+          ],
+          [
+            "Faux oak tree",
+            "Set dressing",
+            "R04-S02-B01",
+            "01",
+            "Needs repair"
+          ],
+          [
+            "School desk · 1960s",
+            "Furniture",
+            "R03-S01-B02",
+            "02",
+            "Fair"
+          ]
+        ],
+        "highlight": [
+          "Cupboard",
+          "148 props",
+          "36 bins",
+          "6 racks",
+          "94% photos"
+        ],
+        "footer": "Every row carries a rack-shelf-bin code and a photo filename in the Photo & Condition tab.",
+        "pill": "148 props cataloged"
+      },
+      {
+        "key": "photo",
+        "label": "Photo & Condition",
+        "sheetTitle": "Photo_Condition.xlsx · Main Cupboard",
+        "columns": [
+          "Prop",
+          "Photo file",
+          "Last checked",
+          "Issue",
+          "Status"
+        ],
+        "numericCols": [],
+        "rows": [
+          [
+            "Brass oil lamp",
+            "IMG_0412.jpg",
+            "Oct 04",
+            "None",
+            "Ready"
+          ],
+          [
+            "Vintage rotary phone",
+            "IMG_0418.jpg",
+            "Oct 04",
+            "Cord frayed",
+            "Repair"
+          ],
+          [
+            "Faux oak tree",
+            "IMG_0421.jpg",
+            "Oct 04",
+            "One branch loose",
+            "Repair"
+          ],
+          [
+            "School desk · 1960s",
+            "IMG_0427.jpg",
+            "Oct 04",
+            "Scratch on top",
+            "Ready"
+          ]
+        ],
+        "highlight": [
+          "Photos",
+          "139 of 148",
+          "9 missing",
+          "2 repairs",
+          "94% covered"
+        ],
+        "footer": "Photo filenames follow PROP-###.jpg so the register can link to the image folder.",
+        "pill": "9 photos missing"
+      },
+      {
+        "key": "loans",
+        "label": "Loans & Deposits",
+        "sheetTitle": "Loans_Deposits.xlsx · October loans",
+        "columns": [
+          "Prop",
+          "Borrower",
+          "Due",
+          "Deposit",
+          "Status"
+        ],
+        "numericCols": [
+          3
+        ],
+        "rows": [
+          [
+            "Vintage rotary phone",
+            "Ms. Reyes · Drama 2",
+            "Oct 18",
+            "$40",
+            "Out"
+          ],
+          [
+            "Brass oil lamp",
+            "Spring Musical",
+            "Nov 02",
+            "$60",
+            "Out"
+          ],
+          [
+            "Faux oak tree",
+            "District showcase",
+            "Oct 12",
+            "$75",
+            "Returned"
+          ],
+          [
+            "School desk · 1960s",
+            "Mr. Hale · History",
+            "Oct 25",
+            "$50",
+            "Overdue"
+          ]
+        ],
+        "highlight": [
+          "Loans",
+          "4 out",
+          "$225 held",
+          "1 overdue",
+          "1 returned"
+        ],
+        "footer": "Deposits are held against replacement value; condition is checked at checkout and return.",
+        "pill": "$225 deposits held"
+      },
+      {
+        "key": "build",
+        "label": "Build vs Rent",
+        "sheetTitle": "Build_vs_Rent.xlsx · Spring Musical props",
+        "columns": [
+          "Prop",
+          "Build cost",
+          "Rent / use",
+          "Uses",
+          "Payback"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "Custom throne",
+            "$310",
+            "$120",
+            "3",
+            "3 uses"
+          ],
+          [
+            "Period telephone",
+            "$95",
+            "$45",
+            "4",
+            "3 uses"
+          ],
+          [
+            "Faux oak tree",
+            "$410",
+            "$160",
+            "2",
+            "3 uses"
+          ],
+          [
+            "Oversized storybook",
+            "$140",
+            "$70",
+            "3",
+            "3 uses"
+          ]
+        ],
+        "highlight": [
+          "4 props",
+          "$955 build",
+          "$395 / use",
+          "3 avg",
+          "2 pay back in 2"
+        ],
+        "footer": "Build cost includes materials, labor, transport and storage across the reuse count.",
+        "pill": "2 props pay back in 2 uses"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Will this work for a school drama department with a small cupboard?",
+      "a": "Yes. The kit is designed for school and community theatre cupboards where one teacher, stage manager or volunteer keeps track of props. Start with the props that move most often and add the rest as you photograph them."
+    },
+    {
+      "q": "Is ShelfCue a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-prop charges or renewals. The free calculators stay free, and the workbook files are yours to keep and use offline."
+    },
+    {
+      "q": "Do I need a database or special inventory software?",
+      "a": "No. The catalog is a standard .xlsx workbook plus a .csv starter and PDF labels. Photos stay in a folder on your computer; the workbook stores the filename and location note. No macros or add-ins are required."
+    },
+    {
+      "q": "Can I use my own rack and bin numbering?",
+      "a": "Yes. Use the tag generator or your existing cupboard scheme. Keep one code format across labels, the register and loan slips so a returned prop goes back to the right bin."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If a file does not open or you are unsure how to set up your photo folder, email support and we will help you get the catalog running."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A tidier prop cupboard.",
+    "lead": "Start with the free calculators. When you are ready to stop buying the same prop twice, the catalog kit is $19 once — and it is yours to keep.",
+    "cardEyebrow": "ShelfCue Local Prop Photo Catalog Kit",
+    "cardTitle": "Photos, tags, loans and prop costs in one offline workbook.",
+    "cardLead": "A complete prop cupboard system for school and theatre: photo register, condition log, loan deposits and build-vs-rent comparisons.",
+    "note": "No subscription. No per-prop fees. Works offline.",
+    "features": [
+      "4-tab Local Prop Photo Catalog Workbook (.xlsx)",
+      "Prop & bin starter (.csv) with editable category, rack and condition fields",
+      "Printable rack, shelf and bin labels plus a loan receipt slip",
+      "Loan and deposit tracker with due dates, condition and return notes",
+      "Build-vs-rent comparison with materials, labor, transport and reuse count",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Catalog Kit — $19",
+    "guarantee": "14-day money-back guarantee. If the kit does not fit your prop cupboard workflow, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Local Prop Photo Catalog Kit",
+    "heroEyebrow": "ShelfCue Local Prop Photo Catalog Kit",
+    "heroTitle": "Make the prop cupboard findable again.",
+    "heroLead": "Stop digging through unlabeled bins while the director waits. Get one offline workbook that gives every prop a photo, a rack code, a condition note, a loan record and a build-or-rent answer.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-prop charges. 14-day money-back guarantee.",
+    "cta": "Get the Catalog Kit — $19",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: a prop register, photo and condition notes, a loan and deposit log and a build-vs-rent comparison.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from a messy cupboard to a labeled catalog.",
+    "stepsLead": "Set up your rack codes once, photograph the props in batches and use the same register for loans and build decisions.",
+    "steps": [
+      {
+        "title": "Photograph and register the props",
+        "description": "Take one clear photo per prop, assign a rack-shelf-bin code and enter the category, condition and storage location in the register."
+      },
+      {
+        "title": "Tag bins and log loans",
+        "description": "Print the rack and bin labels, attach the loan slip and record borrower, due date, deposit and return condition when an item leaves the cupboard."
+      },
+      {
+        "title": "Decide build vs rent with real costs",
+        "description": "Compare materials, build labor, transport, storage and rental fees across the number of times the show will reuse the prop before committing the build crew."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 catalog kit.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the files on your laptop, keep them offline and use them through every production.",
+    "compareEyebrow": "Free tools vs Pro Kit",
+    "compareTitle": "Free calculators size one shelf. The kit runs the whole cupboard.",
+    "compareLead": "The free web calculators stay free. The kit is for prop cupboards that need a repeatable photo catalog, loan trail and build decision record that survives a change of staff or season.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Pro Kit · $19"
+    ],
+    "compareRows": [
+      [
+        "Prop register",
+        "Not included",
+        "Prop Register tab with name, category, rack code, bin and condition"
+      ],
+      [
+        "Photo tracking",
+        "Not included",
+        "Photo & Condition tab with photo filename, last check, issue and status"
+      ],
+      [
+        "Shelf capacity",
+        "Plan one shelf unit or bin layout",
+        "Prop Register tab with rack, shelf and bin codes"
+      ],
+      [
+        "Loans and deposits",
+        "Calculate one loan deposit and return balance",
+        "Loans & Deposits tab with borrower, due date, deposit, condition and status"
+      ],
+      [
+        "Build vs rent",
+        "Compare one prop build with rent",
+        "Build vs Rent tab with materials, labor, transport, storage and payback uses"
+      ],
+      [
+        "Tag labels",
+        "Generate one rack and bin code",
+        "Prop Register tab plus printable label sheet and loan receipt slip"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Kit questions",
+    "faqTitle": "A few things prop managers ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the workbook?",
+        "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The starter is a plain .csv, and the labels and formula card are PDFs. No macros or add-ins are required."
+      },
+      {
+        "q": "Where do the prop photos live?",
+        "a": "The photos stay in a folder on your computer or school drive. The workbook stores the filename and a short location note, so you can open the image by name without importing it into the spreadsheet. A consistent naming rule keeps the catalog fast to use."
+      },
+      {
+        "q": "How many props can I catalog?",
+        "a": "The workbook is row-based and ships with example rows, so you can add props up to the limits of your spreadsheet app. A school or community theatre cupboard with a few hundred props fits comfortably."
+      },
+      {
+        "q": "Can I track loans to classrooms and other productions?",
+        "a": "Yes. The Loans & Deposits tab records borrower, due date, deposit, condition at checkout and return notes. Use the loan receipt slip as a physical tag in the bin while the item is out."
+      },
+      {
+        "q": "Does the build-vs-rent calculator include storage and transport?",
+        "a": "Yes. You can include transport and storage in the build cost and compare it with the rental fee across the number of uses. The result shows the payback uses and cost per use."
+      }
+    ],
+    "buyTitle": "Get the ShelfCue Local Prop Photo Catalog Kit",
+    "buyLead": "Everything you need to photograph, tag, lend and cost your prop cupboard — without a monthly subscription or a pile of half-built spreadsheets.",
+    "buyBullets": [
+      "4-tab prop register, photo, loan and build-vs-rent workbook (.xlsx)",
+      "Prop & bin starter (.csv) plus two useful PDFs",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "shelf-capacity-planner",
+      "name": "Prop Storage Bin & Shelf Capacity Planner",
+      "navLabel": "Shelf Capacity Planner",
+      "navHint": "Bins, levels and footprint",
+      "cardTitle": "Prop Storage Bin & Shelf Capacity Planner",
+      "cardDescription": "Plan how many bins fit on a shelf unit, how many shelf levels are usable and how much of the footprint is used.",
+      "cardCta": "Plan a shelf",
+      "icon": "sheet",
+      "seoTitle": "Prop Storage Bin & Shelf Capacity Planner (Free) | ShelfCue",
+      "seoDescription": "Free prop cupboard planner: enter shelf dimensions, bin size, shelf count and aisle clearance to see bins per level, total bins, footprint use, shelf area and bin volume.",
+      "eyebrow": "Free storage tool",
+      "heroTitle": "Prop Storage Bin & Shelf Capacity Planner",
+      "heroLead": "Know how many bins fit before you buy shelving or reorder the cupboard.",
+      "metaPills": [
+        "No sign-up",
+        "Bins + shelf levels",
+        "Works on mobile"
+      ],
+      "intro": "A shelf unit that looks big can hold far fewer bins once height, depth and aisle clearance are counted. This planner fits rectangular bins across, deep and vertically, checks usable shelf levels and reports the bin count, footprint utilization and shelf area.",
+      "formulaTitle": "How the shelf capacity is calculated",
+      "formulaLead": "Bins fit in a grid. The shelf count and shelf height decide how many levels are usable, and the aisle clearance flags whether the cupboard is accessible.",
+      "formulas": [
+        {
+          "label": "Bins across",
+          "code": "Floor(Shelf width ÷ Bin width)",
+          "note": "Whole bins only; leftover width becomes dead shelf space."
+        },
+        {
+          "label": "Bins deep",
+          "code": "Floor(Shelf depth ÷ Bin depth)",
+          "note": "A deep shelf can hold two rows, but only if the front row is reachable."
+        },
+        {
+          "label": "Usable shelf levels",
+          "code": "Minimum(Shelf count, Floor(Shelf height ÷ Bin height))",
+          "note": "The height of the bin, not the shelf spacing label, sets the physical limit."
+        },
+        {
+          "label": "Total bins",
+          "code": "Bins across × Bins deep × Usable levels",
+          "note": "Multiply by the number of shelf units if you are planning a full wall."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Shelf width",
+            "Usable shelf width",
+            "96 in"
+          ],
+          [
+            "Shelf depth",
+            "Usable shelf depth",
+            "24 in"
+          ],
+          [
+            "Shelf height",
+            "Full shelf unit height",
+            "72 in"
+          ],
+          [
+            "Bin width",
+            "Outside bin width",
+            "18 in"
+          ],
+          [
+            "Bin depth",
+            "Outside bin depth",
+            "16 in"
+          ],
+          [
+            "Bin height",
+            "Outside bin height",
+            "12 in"
+          ],
+          [
+            "Bins across",
+            "Floor(96 ÷ 18)",
+            "5 bins"
+          ],
+          [
+            "Bins deep",
+            "Floor(24 ÷ 16)",
+            "1 deep"
+          ],
+          [
+            "Usable levels",
+            "MIN(4 shelves, Floor(72 ÷ 12))",
+            "4 levels"
+          ],
+          [
+            "Total bins",
+            "5 × 1 × 4",
+            "20 bins"
+          ]
+        ]
+      },
+      "howToTitle": "How to plan a prop cupboard shelf layout",
+      "steps": [
+        "Measure the usable shelf width and depth, not the outside dimensions of the shelving unit.",
+        "Measure the outside width, depth and height of the bin you intend to buy; add a little clearance if lids or handles protrude.",
+        "Count the actual shelf levels and compare with the height the bins need; shelves closer than the bin height do not count.",
+        "Enter the aisle clearance in front of the cupboard; 36 inches is a practical minimum for a wheelchair or a volunteer carrying a large prop.",
+        "Check the total bin count and footprint utilization, then leave a spare bin or two for odd-sized props and returns."
+      ],
+      "notes": [
+        {
+          "heading": "A deep shelf is not always more storage",
+          "body": "Two rows of bins look efficient on paper, but the back row disappears behind the front row. For props that leave the cupboard often, one row of bins with clear labels is faster than a deeper shelf with twice the capacity. Use the footprint percentage as a guide, not a goal."
+        },
+        {
+          "heading": "Leave room for the odd shapes",
+          "body": "Hats, lamps, faux trees and oversized storybooks do not fit standard bins. Plan the regular bins first, then reserve one open shelf or a tall corner for irregular props. A cupboard that is 100% packed on day one has no room for the next donation."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do I calculate bins per shelf?",
+          "a": "Divide the usable shelf width by the outside bin width and round down, then divide the shelf depth by the bin depth and round down. Multiply the two numbers to get bins per shelf level."
+        },
+        {
+          "q": "What aisle clearance should a prop cupboard have?",
+          "a": "Plan for at least 36 inches in front of the cupboard where possible. That gives a volunteer room to open a bin, kneel or carry a large prop, and keeps the cupboard accessible."
+        },
+        {
+          "q": "Should I count shelf height or shelf count?",
+          "a": "Both. The physical height limits how many bins fit vertically, and the actual shelf count limits how many levels exist. The planner uses the smaller of the two numbers."
+        }
+      ],
+      "calc": {
+        "title": "Prop Storage Bin & Shelf Capacity Planner",
+        "subtitle": "Shelf and bin dimensions to bins per level, total bins and footprint use.",
+        "kicker": "Shelf capacity",
+        "note": "Measure inside shelf dimensions and outside bin dimensions. Leave spare capacity for odd-sized props.",
+        "presets": [
+          {
+            "key": "main-cupboard",
+            "label": "Main cupboard · 96 in shelf",
+            "values": {
+              "shelfWidth": 96,
+              "shelfDepth": 24,
+              "shelfHeight": 72,
+              "binWidth": 18,
+              "binDepth": 16,
+              "binHeight": 12,
+              "shelfCount": 4,
+              "aisleClearance": 42
+            }
+          },
+          {
+            "key": "rolling-rack",
+            "label": "Rolling rack · 72 in shelf",
+            "values": {
+              "shelfWidth": 72,
+              "shelfDepth": 18,
+              "shelfHeight": 60,
+              "binWidth": 16,
+              "binDepth": 12,
+              "binHeight": 10,
+              "shelfCount": 4,
+              "aisleClearance": 36
+            }
+          },
+          {
+            "key": "tall-cupboard",
+            "label": "Tall cupboard · 48 in shelf",
+            "values": {
+              "shelfWidth": 48,
+              "shelfDepth": 20,
+              "shelfHeight": 84,
+              "binWidth": 12,
+              "binDepth": 16,
+              "binHeight": 8,
+              "shelfCount": 6,
+              "aisleClearance": 30
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "shelfWidth",
+            "label": "Shelf width",
+            "type": "number",
+            "default": 96,
+            "min": 6,
+            "step": 1,
+            "unit": "in"
+          },
+          {
+            "key": "shelfDepth",
+            "label": "Shelf depth",
+            "type": "number",
+            "default": 24,
+            "min": 4,
+            "step": 1,
+            "unit": "in"
+          },
+          {
+            "key": "shelfHeight",
+            "label": "Shelf unit height",
+            "type": "number",
+            "default": 72,
+            "min": 6,
+            "step": 1,
+            "unit": "in"
+          },
+          {
+            "key": "binWidth",
+            "label": "Bin width",
+            "type": "number",
+            "default": 18,
+            "min": 2,
+            "step": 1,
+            "unit": "in"
+          },
+          {
+            "key": "binDepth",
+            "label": "Bin depth",
+            "type": "number",
+            "default": 16,
+            "min": 2,
+            "step": 1,
+            "unit": "in"
+          },
+          {
+            "key": "binHeight",
+            "label": "Bin height",
+            "type": "number",
+            "default": 12,
+            "min": 2,
+            "step": 1,
+            "unit": "in"
+          },
+          {
+            "key": "shelfCount",
+            "label": "Shelf levels",
+            "type": "number",
+            "default": 4,
+            "min": 1,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "key": "aisleClearance",
+            "label": "Aisle clearance",
+            "type": "number",
+            "default": 42,
+            "min": 0,
+            "max": 120,
+            "step": 1,
+            "unit": "in",
+            "hint": "36 in or more is a practical accessible aisle."
+          }
+        ],
+        "compute": "var sw=Math.max(0,Number(v.shelfWidth));var sd=Math.max(0,Number(v.shelfDepth));var sh=Math.max(0,Number(v.shelfHeight));var bw=Math.max(1,Number(v.binWidth));var bd=Math.max(1,Number(v.binDepth));var bh=Math.max(1,Number(v.binHeight));var shelves=Math.max(1,Math.round(Number(v.shelfCount)));var aisle=Math.max(0,Number(v.aisleClearance));var across=Math.floor(sw/bw);var deep=Math.floor(sd/bd);var maxLevels=Math.floor(sh/bh);var levels=Math.max(0,Math.min(shelves,maxLevels));var binsPerLevel=across*deep;var totalBins=binsPerLevel*levels;var shelfAreaSqFt=sw*sd*shelves/144;var usedFootprintPct=shelfAreaSqFt>0?(totalBins*bw*bd/144)/shelfAreaSqFt*100:0;var binVolumeCuFt=bw*bd*bh/1728;var aisleOk=aisle>=36?1:0;return {totalBins:totalBins,binsPerLevel:binsPerLevel,usedFootprintPct:usedFootprintPct,shelfAreaSqFt:shelfAreaSqFt,across:across,deep:deep,maxLevels:maxLevels,effectiveLevels:levels,binVolumeCuFt:binVolumeCuFt,aisleOk:aisleOk};",
+        "results": [
+          {
+            "key": "totalBins",
+            "label": "Total bins",
+            "format": "integer",
+            "sub": "Across × deep × usable levels"
+          },
+          {
+            "key": "binsPerLevel",
+            "label": "Bins per shelf",
+            "format": "integer",
+            "sub": "Across × deep on one level"
+          },
+          {
+            "key": "usedFootprintPct",
+            "label": "Shelf footprint used",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Bin footprint ÷ shelf area"
+          },
+          {
+            "key": "shelfAreaSqFt",
+            "label": "Shelf area",
+            "format": "number",
+            "digits": 1,
+            "sub": "Square feet across all levels"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "across",
+            "label": "Bins across",
+            "format": "integer"
+          },
+          {
+            "key": "deep",
+            "label": "Bins deep",
+            "format": "integer"
+          },
+          {
+            "key": "maxLevels",
+            "label": "Levels allowed by height",
+            "format": "integer"
+          },
+          {
+            "key": "effectiveLevels",
+            "label": "Usable shelf levels",
+            "format": "integer"
+          },
+          {
+            "key": "binVolumeCuFt",
+            "label": "Volume per bin (cu ft)",
+            "format": "number",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.effectiveLevels < v.shelfCount",
+            "level": "warn",
+            "text": "Shelf height limits the usable levels below your shelf count. Check the spacing before buying bins."
+          },
+          {
+            "when": "m.aisleOk === 0",
+            "level": "warn",
+            "text": "Aisle clearance is below 36 inches. That makes it harder to open bins and move large props safely."
+          },
+          {
+            "when": "m.usedFootprintPct > 90",
+            "level": "info",
+            "text": "The footprint is over 90% used. Leave at least one spare bin or open shelf for odd-sized props and returns."
+          },
+          {
+            "when": "m.totalBins > 0",
+            "level": "ok",
+            "text": "Print labels for each rack-shelf-bin code and keep the layout map inside the cupboard door."
+          }
+        ],
+        "copy": {
+          "title": "SHELFCUE — SHELF CAPACITY PLAN",
+          "lines": [
+            "Shelf: {shelfWidth} × {shelfDepth} × {shelfHeight} in · {shelfCount} levels · aisle {aisleClearance} in",
+            "Bin: {binWidth} × {binDepth} × {binHeight} in",
+            "Bins across: {across} · deep: {deep} · usable levels: {effectiveLevels}",
+            "Total bins: {totalBins} · footprint used: {usedFootprintPct}%",
+            "Shelf area: {shelfAreaSqFt} sq ft · volume per bin: {binVolumeCuFt} cu ft"
+          ],
+          "footer": "Measure inside shelf dimensions and outside bin dimensions before ordering shelving or bins."
+        }
+      }
+    },
+    {
+      "slug": "prop-loan-deposit-tracker",
+      "name": "Prop Loan Deposit & Return Calculator",
+      "navLabel": "Prop Loan Deposit Tracker",
+      "navHint": "Deposit, fees and refund",
+      "cardTitle": "Prop Loan Deposit & Return Calculator",
+      "cardDescription": "Calculate a prop loan deposit, rental fee, late fee, damage deduction and the refund due when the item comes back.",
+      "cardCta": "Check a loan return",
+      "icon": "receipt",
+      "seoTitle": "Prop Loan Deposit & Return Calculator (Free) | ShelfCue",
+      "seoDescription": "Free prop loan deposit calculator: enter replacement value, deposit percentage, loan days, late days, damage deduction and lost items to get charges, refund due and coverage.",
+      "eyebrow": "Free loan tool",
+      "heroTitle": "Prop Loan Deposit & Return Calculator",
+      "heroLead": "Set a deposit that covers the prop and settle the return without a guessing game.",
+      "metaPills": [
+        "No sign-up",
+        "Deposit + refund",
+        "Works on mobile"
+      ],
+      "intro": "A prop loan works best when the deposit, rental fee, late charge and damage deduction are agreed before the item leaves the cupboard. This calculator totals the charges, compares them with the deposit held and shows the refund due or the balance the borrower still owes.",
+      "formulaTitle": "How the loan settlement is built",
+      "formulaLead": "The deposit is a percentage of replacement value. Charges accumulate from the loan fee, late days and damage, then settle against the deposit.",
+      "formulas": [
+        {
+          "label": "Deposit held",
+          "code": "Replacement value × Deposit % ÷ 100",
+          "note": "A deposit is not income; it is held against loss or damage."
+        },
+        {
+          "label": "Rental fee",
+          "code": "Replacement value × Daily fee % ÷ 100 × Loan days",
+          "note": "The daily fee is a small percentage of replacement value, not the full value."
+        },
+        {
+          "label": "Total charges",
+          "code": "Rental fee + Late fee + Damage deduction + Lost item value",
+          "note": "Late fee is late days × daily late fee."
+        },
+        {
+          "label": "Refund due",
+          "code": "Deposit held − Total charges",
+          "note": "A negative refund is a balance the borrower still owes."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Replacement value",
+            "Cost to replace the prop",
+            "$240"
+          ],
+          [
+            "Deposit at 50%",
+            "$240 × 50%",
+            "$120"
+          ],
+          [
+            "Loan days",
+            "Days the prop is out",
+            "7"
+          ],
+          [
+            "Daily fee at 2%",
+            "$240 × 2% × 7",
+            "$33.60"
+          ],
+          [
+            "Late fee",
+            "2 late days × $15",
+            "$30.00"
+          ],
+          [
+            "Damage deduction",
+            "Agreed repair cost",
+            "$20.00"
+          ],
+          [
+            "Total charges",
+            "$33.60 + $30 + $20",
+            "$83.60"
+          ],
+          [
+            "Refund due",
+            "$120 − $83.60",
+            "$36.40"
+          ],
+          [
+            "Charge coverage",
+            "$83.60 ÷ $120",
+            "69.7%"
+          ]
+        ]
+      },
+      "howToTitle": "How to lend a prop without losing track of it",
+      "steps": [
+        "Agree the replacement value before the loan; use a real replacement quote, not a sentimental value.",
+        "Set a deposit percentage that covers the deductible or replacement risk; 50% is a practical starting point for school loans, 100% for high-risk items.",
+        "Record the loan days and the daily fee, then check the condition with the borrower at checkout and take a photo.",
+        "At return, note late days and any damage, and agree the deduction before refunding the deposit.",
+        "Keep the signed loan slip with the prop's photo record and update the condition status in the catalog."
+      ],
+      "notes": [
+        {
+          "heading": "A deposit is not a sale",
+          "body": "Hold deposits in a separate envelope or account so they are not spent on the next show. When the prop comes back in good condition, the refund should be immediate and traceable. A deposit that gets spent becomes a refund argument."
+        },
+        {
+          "heading": "Photograph the condition at both ends",
+          "body": "A photo at checkout and a photo at return settle most damage disputes in seconds. The catalog already stores a photo; add a return note and a date when the prop comes back. If the item is replacement-only, note the supplier and lead time."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How much deposit should a school prop loan take?",
+          "a": "A 50% deposit of replacement value is a practical default for low-risk hand props; use 100% for fragile, rare or expensive items. The deposit should be high enough to make return matter without pricing a classroom out of the loan."
+        },
+        {
+          "q": "What if the deposit does not cover the damage?",
+          "a": "The calculator shows a negative refund, which is the balance still owed. Record the amount, the damage note and the photos, then agree a repayment or replacement plan with the borrower."
+        },
+        {
+          "q": "Should rental fees be charged for internal school loans?",
+          "a": "Many school cupboards charge no rental fee for internal loans and use only a refundable deposit. Set the daily fee to zero if that is your policy; the calculator still tracks the deposit, late days and damage."
+        }
+      ],
+      "calc": {
+        "title": "Prop Loan Deposit & Return Calculator",
+        "subtitle": "Deposit, rental fee, late charge and damage to a refund due.",
+        "kicker": "Loan settlement",
+        "note": "Agree replacement value and damage deductions before the prop leaves the cupboard.",
+        "presets": [
+          {
+            "key": "period-hat",
+            "label": "Period hat · 7-day loan",
+            "values": {
+              "replacementValue": 240,
+              "depositPct": 50,
+              "loanDays": 7,
+              "dailyFeePct": 2,
+              "lateDays": 2,
+              "lateFeePerDay": 15,
+              "damageDeduction": 20,
+              "lostItems": 0
+            }
+          },
+          {
+            "key": "prop-sword",
+            "label": "Prop sword · 3-day loan",
+            "values": {
+              "replacementValue": 85,
+              "depositPct": 100,
+              "loanDays": 3,
+              "dailyFeePct": 1.5,
+              "lateDays": 0,
+              "lateFeePerDay": 10,
+              "damageDeduction": 0,
+              "lostItems": 0
+            }
+          },
+          {
+            "key": "vintage-radio",
+            "label": "Vintage radio · late return",
+            "values": {
+              "replacementValue": 180,
+              "depositPct": 75,
+              "loanDays": 10,
+              "dailyFeePct": 2.5,
+              "lateDays": 4,
+              "lateFeePerDay": 12,
+              "damageDeduction": 35,
+              "lostItems": 1
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "replacementValue",
+            "label": "Replacement value",
+            "type": "number",
+            "default": 240,
+            "min": 0,
+            "step": 5,
+            "prefix": "$"
+          },
+          {
+            "key": "depositPct",
+            "label": "Deposit",
+            "type": "range",
+            "default": 50,
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "unit": "%"
+          },
+          {
+            "key": "loanDays",
+            "label": "Loan days",
+            "type": "number",
+            "default": 7,
+            "min": 0,
+            "max": 365,
+            "step": 1,
+            "unit": "days"
+          },
+          {
+            "key": "dailyFeePct",
+            "label": "Daily fee",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 20,
+            "step": 0.5,
+            "unit": "%"
+          },
+          {
+            "key": "lateDays",
+            "label": "Late days",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 90,
+            "step": 1,
+            "unit": "days"
+          },
+          {
+            "key": "lateFeePerDay",
+            "label": "Late fee per day",
+            "type": "number",
+            "default": 15,
+            "min": 0,
+            "step": 1,
+            "prefix": "$"
+          },
+          {
+            "key": "damageDeduction",
+            "label": "Damage deduction",
+            "type": "number",
+            "default": 20,
+            "min": 0,
+            "step": 5,
+            "prefix": "$"
+          },
+          {
+            "key": "lostItems",
+            "label": "Lost items",
+            "type": "number",
+            "default": 0,
+            "min": 0,
+            "max": 10,
+            "step": 1
+          }
+        ],
+        "compute": "var value=Math.max(0,Number(v.replacementValue));var depositPct=Math.min(100,Math.max(0,Number(v.depositPct)));var deposit=value*depositPct/100;var days=Math.max(0,Number(v.loanDays));var dailyPct=Math.max(0,Number(v.dailyFeePct));var rentalFee=value*dailyPct/100*days;var lateDays=Math.max(0,Number(v.lateDays));var lateFee=lateDays*Math.max(0,Number(v.lateFeePerDay));var damage=Math.max(0,Number(v.damageDeduction));var lost=Math.max(0,Math.round(Number(v.lostItems)))*value;var damageTotal=damage+lost;var totalCharges=rentalFee+lateFee+damageTotal;var refundDue=deposit-totalCharges;var coveragePct=deposit>0?totalCharges/deposit*100:0;var amountDue=Math.max(0,-refundDue);return {depositHeld:deposit,rentalFee:rentalFee,lateFee:lateFee,damageTotal:damageTotal,totalCharges:totalCharges,refundDue:refundDue,coveragePct:coveragePct,amountDue:amountDue,replacementValue:value};",
+        "results": [
+          {
+            "key": "depositHeld",
+            "label": "Deposit held",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Replacement value × deposit %"
+          },
+          {
+            "key": "rentalFee",
+            "label": "Rental fee",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Daily fee × loan days"
+          },
+          {
+            "key": "refundDue",
+            "label": "Refund due",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Deposit minus all charges"
+          },
+          {
+            "key": "totalCharges",
+            "label": "Total charges",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Rental, late and damage charges"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "replacementValue",
+            "label": "Replacement value",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "lateFee",
+            "label": "Late fee",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "damageTotal",
+            "label": "Damage and lost items",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "totalCharges",
+            "label": "Total charges",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "coveragePct",
+            "label": "Charges covered by deposit",
+            "format": "percent",
+            "digits": 1
+          },
+          {
+            "key": "amountDue",
+            "label": "Balance still owed",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.refundDue < 0",
+            "level": "warn",
+            "text": "Charges exceed the deposit. Record the balance owed and agree a repayment or replacement plan with the borrower."
+          },
+          {
+            "when": "m.coveragePct > 100",
+            "level": "warn",
+            "text": "Total charges are above the deposit held. The loan policy may need a higher deposit for this type of prop."
+          },
+          {
+            "when": "v.depositPct < 50",
+            "level": "info",
+            "text": "A deposit below 50% of replacement value leaves the cupboard exposed if the prop is damaged or lost."
+          },
+          {
+            "when": "v.lateDays > 0",
+            "level": "info",
+            "text": "Late days are included in the settlement. Note the return date and condition on the loan slip."
+          }
+        ],
+        "copy": {
+          "title": "SHELFCUE — PROP LOAN SETTLEMENT",
+          "lines": [
+            "Prop replacement value: {replacementValue} · deposit: {depositPct}% ({depositHeld})",
+            "Loan: {loanDays} days at {dailyFeePct}%/day = {rentalFee}",
+            "Late: {lateDays} days × {lateFeePerDay} · damage/lost: {damageTotal}",
+            "Total charges: {totalCharges} · refund due: {refundDue}",
+            "Balance still owed: {amountDue}"
+          ],
+          "footer": "Record checkout and return condition photos with the loan slip before refunding the deposit."
+        }
+      }
+    },
+    {
+      "slug": "build-vs-rent-estimator",
+      "name": "Show Prop Build-vs-Rent Budget Estimator",
+      "navLabel": "Build vs Rent Estimator",
+      "navHint": "Build cost and payback",
+      "cardTitle": "Show Prop Build-vs-Rent Budget Estimator",
+      "cardDescription": "Compare the cost of building a prop with renting it across multiple uses, including labor, transport and storage.",
+      "cardCta": "Compare build vs rent",
+      "icon": "scale",
+      "seoTitle": "Show Prop Build-vs-Rent Budget Calculator (Free) | ShelfCue",
+      "seoDescription": "Free prop build-vs-rent calculator: enter materials, build hours, labor rate, rental fee, reuse count, transport and storage to see total cost, savings and payback uses.",
+      "eyebrow": "Free prop budget tool",
+      "heroTitle": "Show Prop Build-vs-Rent Budget Estimator",
+      "heroLead": "Decide whether to build the prop once or rent it every time — before the build crew buys lumber.",
+      "metaPills": [
+        "No sign-up",
+        "Reuse count included",
+        "Works on mobile"
+      ],
+      "intro": "Building a prop feels cheaper because the materials bill is visible, while the labor and storage are easy to ignore. This calculator adds materials, build labor, transport and storage across the number of uses, compares them with renting each time, and shows the savings and break-even uses.",
+      "formulaTitle": "How build vs rent is compared",
+      "formulaLead": "Compare total cost across the same number of uses, then check how many uses the build needs to pay back its upfront cost.",
+      "formulas": [
+        {
+          "label": "Build cost",
+          "code": "Materials + (Build hours × Labor rate) + Transport + Storage",
+          "note": "Include a fair value for volunteer time if the build crew would otherwise be working on another show."
+        },
+        {
+          "label": "Rent cost per use",
+          "code": "(Rental fee per day × Rental days) + Transport",
+          "note": "Add damage waiver and delivery fees if the rental house charges them."
+        },
+        {
+          "label": "Total comparison",
+          "code": "Build total vs Rent per use × Reuse count",
+          "note": "Use the same number of uses on both sides."
+        },
+        {
+          "label": "Break-even uses",
+          "code": "Ceiling(Build total ÷ Rent cost per use)",
+          "note": "The build pays back once the show reaches that many uses."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Materials",
+            "Lumber, fabric, paint and hardware",
+            "$180"
+          ],
+          [
+            "Build labor",
+            "6 hours × $25",
+            "$150"
+          ],
+          [
+            "Transport",
+            "Pickup and delivery",
+            "$25"
+          ],
+          [
+            "Storage",
+            "$20 per season × 3 uses",
+            "$60"
+          ],
+          [
+            "Build total",
+            "$180 + $150 + $25 + $60",
+            "$415"
+          ],
+          [
+            "Rent per use",
+            "$35/day × 10 days + $25",
+            "$375"
+          ],
+          [
+            "Rent total for 3 uses",
+            "$375 × 3",
+            "$1,125"
+          ],
+          [
+            "Build savings",
+            "$1,125 − $415",
+            "$710"
+          ],
+          [
+            "Break-even uses",
+            "Ceiling($415 ÷ $375)",
+            "2 uses"
+          ]
+        ]
+      },
+      "howToTitle": "How to decide whether to build or rent a prop",
+      "steps": [
+        "Get a real materials list and price it at your usual supplier; include paint, hardware and the pieces that will be thrown away.",
+        "Count build hours honestly, including design, cutting, assembly, finishing and touch-up notes.",
+        "Get a rental quote for the same prop, including delivery, damage waiver and the number of days the show needs it.",
+        "Estimate how many productions or events will reuse the prop; include storage and transport between uses.",
+        "Compare total cost and break-even uses, then consider whether the cupboard has space and whether the prop is generic enough to reuse."
+      ],
+      "notes": [
+        {
+          "heading": "Storage is part of the build cost",
+          "body": "A prop that costs $200 to build but takes a shelf for five years is not free. Add a storage line per season and check whether the cupboard has room. A rental that goes back to the warehouse is often cheaper than a build that slowly blocks the aisle."
+        },
+        {
+          "heading": "Volunteer time still has a budget",
+          "body": "School and community theatre relies on volunteer hours, but those hours are not unlimited. Include a modest labor rate so the comparison reflects the real trade-off between the build crew and the rest of the production. If the rate is zero, the calculator will always favor building."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What labor rate should I use for volunteer build time?",
+          "a": "Use a modest notional rate such as $15–$25 per hour, or the rate your program pays a technical director. A zero rate hides the opportunity cost and makes every build look cheaper than it is."
+        },
+        {
+          "q": "Should I include storage and transport?",
+          "a": "Yes, when the prop will be stored or moved. Storage and transport are real costs that often decide the comparison. Keep them on both sides if the rental also requires delivery."
+        },
+        {
+          "q": "What if the prop is unique and cannot be rented?",
+          "a": "Then the build decision is about budget and time, not a direct comparison. Enter the closest rental equivalent as a reference or set rent to zero and use the build total as your budget line."
+        }
+      ],
+      "calc": {
+        "title": "Show Prop Build-vs-Rent Budget Estimator",
+        "subtitle": "Materials, labor, transport and storage against rental cost across uses.",
+        "kicker": "Build or rent",
+        "note": "Use the same number of uses on both sides. Include transport and storage when they apply.",
+        "presets": [
+          {
+            "key": "custom-throne",
+            "label": "Custom throne · 3 uses",
+            "values": {
+              "materialsCost": 260,
+              "buildHours": 8,
+              "laborRate": 25,
+              "rentDaily": 45,
+              "rentalDays": 10,
+              "reuseCount": 3,
+              "transportCost": 40,
+              "storageCost": 25
+            }
+          },
+          {
+            "key": "period-phone",
+            "label": "Period phone · 4 uses",
+            "values": {
+              "materialsCost": 55,
+              "buildHours": 3,
+              "laborRate": 20,
+              "rentDaily": 18,
+              "rentalDays": 7,
+              "reuseCount": 4,
+              "transportCost": 15,
+              "storageCost": 10
+            }
+          },
+          {
+            "key": "faux-tree",
+            "label": "Faux oak tree · 2 uses",
+            "values": {
+              "materialsCost": 230,
+              "buildHours": 9,
+              "laborRate": 25,
+              "rentDaily": 50,
+              "rentalDays": 12,
+              "reuseCount": 2,
+              "transportCost": 35,
+              "storageCost": 30
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "materialsCost",
+            "label": "Materials",
+            "type": "number",
+            "default": 180,
+            "min": 0,
+            "step": 5,
+            "prefix": "$"
+          },
+          {
+            "key": "buildHours",
+            "label": "Build hours",
+            "type": "number",
+            "default": 6,
+            "min": 0,
+            "step": 0.5,
+            "unit": "h"
+          },
+          {
+            "key": "laborRate",
+            "label": "Labor rate",
+            "type": "number",
+            "default": 25,
+            "min": 0,
+            "step": 1,
+            "prefix": "$",
+            "unit": "/h"
+          },
+          {
+            "key": "rentDaily",
+            "label": "Rental fee per day",
+            "type": "number",
+            "default": 35,
+            "min": 0,
+            "step": 5,
+            "prefix": "$"
+          },
+          {
+            "key": "rentalDays",
+            "label": "Rental days per use",
+            "type": "number",
+            "default": 10,
+            "min": 0,
+            "step": 1,
+            "unit": "days"
+          },
+          {
+            "key": "reuseCount",
+            "label": "Number of uses",
+            "type": "number",
+            "default": 3,
+            "min": 1,
+            "max": 30,
+            "step": 1
+          },
+          {
+            "key": "transportCost",
+            "label": "Transport",
+            "type": "number",
+            "default": 25,
+            "min": 0,
+            "step": 5,
+            "prefix": "$"
+          },
+          {
+            "key": "storageCost",
+            "label": "Storage per use",
+            "type": "number",
+            "default": 20,
+            "min": 0,
+            "step": 5,
+            "prefix": "$"
+          }
+        ],
+        "compute": "var materials=Math.max(0,Number(v.materialsCost));var hours=Math.max(0,Number(v.buildHours));var rate=Math.max(0,Number(v.laborRate));var rentDaily=Math.max(0,Number(v.rentDaily));var rentDays=Math.max(0,Number(v.rentalDays));var uses=Math.max(1,Math.round(Number(v.reuseCount)));var transport=Math.max(0,Number(v.transportCost));var storage=Math.max(0,Number(v.storageCost));var laborCost=hours*rate;var storageTotal=storage*uses;var buildOne=materials+laborCost+transport;var totalBuildCost=buildOne+storageTotal;var rentPerUse=rentDaily*rentDays+transport;var totalRentCost=rentPerUse*uses;var savings=totalRentCost-totalBuildCost;var costPerUse=uses>0?totalBuildCost/uses:0;var breakEvenUses=rentPerUse>0?Math.ceil(totalBuildCost/rentPerUse):0;return {totalBuildCost:totalBuildCost,totalRentCost:totalRentCost,savings:savings,breakEvenUses:breakEvenUses,costPerUse:costPerUse,materialsCost:materials,laborCost:laborCost,storageTotal:storageTotal,rentPerUse:rentPerUse,rentalFeeTotal:totalRentCost};",
+        "results": [
+          {
+            "key": "totalBuildCost",
+            "label": "Build total",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Materials, labor, transport and storage"
+          },
+          {
+            "key": "totalRentCost",
+            "label": "Rent total",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Rental and transport across all uses"
+          },
+          {
+            "key": "savings",
+            "label": "Build savings",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Rent total minus build total"
+          },
+          {
+            "key": "breakEvenUses",
+            "label": "Break-even uses",
+            "format": "integer",
+            "sub": "Uses needed to pay back the build"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "materialsCost",
+            "label": "Materials",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "laborCost",
+            "label": "Build labor",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "storageTotal",
+            "label": "Storage across uses",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "rentPerUse",
+            "label": "Rent per use",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "costPerUse",
+            "label": "Build cost per use",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.savings < 0",
+            "level": "warn",
+            "text": "Renting is cheaper across the planned uses. Recheck the reuse count or the build hours before committing the crew."
+          },
+          {
+            "when": "v.reuseCount <= 1",
+            "level": "info",
+            "text": "A single-use prop rarely pays back a build unless it is unique or required by the script. Compare the rental quote carefully."
+          },
+          {
+            "when": "v.buildHours > 8",
+            "level": "info",
+            "text": "More than eight build hours is a significant volunteer commitment. Confirm the crew and timeline before choosing to build."
+          },
+          {
+            "when": "m.savings > 0",
+            "level": "ok",
+            "text": "Building saves money across the planned uses. Make sure the cupboard has storage space before the prop arrives."
+          }
+        ],
+        "copy": {
+          "title": "SHELFCUE — BUILD VS RENT",
+          "lines": [
+            "Build: {materialsCost} materials + {buildHours} h × {laborRate}/h + {transportCost} transport + {storageCost}/use storage",
+            "Uses: {reuseCount} · build total: {totalBuildCost} · build cost per use: {costPerUse}",
+            "Rent: {rentDaily}/day × {rentalDays} days + {transportCost} = {rentPerUse} per use · total: {totalRentCost}",
+            "Build savings: {savings} · break-even uses: {breakEvenUses}"
+          ],
+          "footer": "Confirm storage space and crew availability before committing to a build."
+        }
+      }
+    },
+    {
+      "slug": "prop-tag-generator",
+      "name": "Standardized Prop Rack & Bin Code Generator",
+      "navLabel": "Prop Tag Generator",
+      "navHint": "Rack, shelf and bin codes",
+      "cardTitle": "Standardized Prop Rack & Bin Code Generator",
+      "cardDescription": "Generate a consistent prop tag, bin location code, numeric ID and label count from rack, shelf, bin and category.",
+      "cardCta": "Generate a prop tag",
+      "icon": "hash",
+      "seoTitle": "Prop Rack & Bin Tag Code Generator (Free) | ShelfCue",
+      "seoDescription": "Free prop tag generator: enter rack, shelf, bin, category, item number and quantity to get a standardized tag code, bin code, numeric ID and labels needed.",
+      "eyebrow": "Free labeling tool",
+      "heroTitle": "Standardized Prop Rack & Bin Code Generator",
+      "heroLead": "Give every prop a code that matches its bin, its photo and its loan slip.",
+      "metaPills": [
+        "No sign-up",
+        "Printable labels",
+        "Works on mobile"
+      ],
+      "intro": "A prop is easy to find when the tag, the bin and the catalog all use the same code. This generator builds a rack-shelf-bin location code, a category-prefixed prop tag, a numeric ID for sorting and the number of labels needed for the quantity.",
+      "formulaTitle": "How the prop tag is built",
+      "formulaLead": "The code combines category, physical location and item number so it sorts cleanly and reads aloud on a busy load-in.",
+      "formulas": [
+        {
+          "label": "Bin code",
+          "code": "R##-S##-B##",
+          "note": "Rack, shelf and bin numbers padded to two digits."
+        },
+        {
+          "label": "Prop tag",
+          "code": "CAT-R##-S##-B##-###",
+          "note": "Category prefix plus the bin code and a three-digit item number."
+        },
+        {
+          "label": "Numeric ID",
+          "code": "Category index × 100,000,000 + Rack × 1,000,000 + Shelf × 10,000 + Bin × 1,000 + Item",
+          "note": "Useful for sorting in a spreadsheet or database."
+        },
+        {
+          "label": "Labels needed",
+          "code": "Ceiling(Item quantity ÷ Labels per sheet)",
+          "note": "Print enough labels for the prop, the bin and the loan copy."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Rack number",
+            "Physical rack",
+            "3"
+          ],
+          [
+            "Shelf number",
+            "Shelf level on the rack",
+            "2"
+          ],
+          [
+            "Bin number",
+            "Bin position on the shelf",
+            "5"
+          ],
+          [
+            "Bin code",
+            "R03-S02-B05",
+            "R03-S02-B05"
+          ],
+          [
+            "Category",
+            "Furniture",
+            "FURN"
+          ],
+          [
+            "Item number",
+            "Sequence in the bin",
+            "14"
+          ],
+          [
+            "Prop tag",
+            "FURN-R03-S02-B05-014",
+            "FURN-R03-S02-B05-014"
+          ],
+          [
+            "Numeric ID",
+            "1 × 100,000,000 + 3 × 1,000,000 + 2 × 10,000 + 5 × 1,000 + 14",
+            "103025014"
+          ],
+          [
+            "Labels needed",
+            "Ceiling(14 ÷ 12)",
+            "2 sheets"
+          ]
+        ]
+      },
+      "howToTitle": "How to set a prop code system that survives a busy show",
+      "steps": [
+        "Number the racks from one end of the cupboard to the other and keep a map taped inside the door.",
+        "Number shelves from the bottom up or top down, whichever you choose, and be consistent across every rack.",
+        "Number bins from left to right on each shelf and use the same bin number in the photo filename and catalog.",
+        "Choose a category prefix and keep it short: FURN, LIGHT, HAND, COST, SET or PAPR.",
+        "Print the tag, attach one copy to the prop and one to the bin, and record the code in the register before the prop goes back."
+      ],
+      "notes": [
+        {
+          "heading": "A code is a contract with future volunteers",
+          "body": "The code only helps if everyone uses it. Put the rack map inside the cupboard, use the same code in the catalog, photo filename and loan slip, and never renumber a shelf in the middle of a season. If a bin moves, update the catalog before the next show."
+        },
+        {
+          "heading": "Keep the tag readable from arm's length",
+          "body": "Small handwritten codes get misread under stage light. Print the tag at a readable size, use a durable label or card stock, and add the prop name under the code. A code that cannot be read in a hurry is not doing its job."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How should I number racks and shelves?",
+          "a": "Start at one end of the cupboard, number racks in order, then number shelves consistently from top or bottom on every rack. Keep a map inside the door so a substitute volunteer can follow the same system."
+        },
+        {
+          "q": "Can I use my own category prefixes?",
+          "a": "Yes. The generator ships with common prefixes for furniture, lighting, hand props, costumes, set dressing and paper props. Choose a short prefix for each category and keep it consistent in the register."
+        },
+        {
+          "q": "Why print more than one label?",
+          "a": "A prop needs a tag, the bin needs a matching label and the loan slip needs the same code. Printing a sheet of labels with the code makes it easy to keep all three in sync."
+        }
+      ],
+      "calc": {
+        "title": "Standardized Prop Rack & Bin Code Generator",
+        "subtitle": "Rack, shelf, bin and category to a tag, bin code and numeric ID.",
+        "kicker": "Prop tag",
+        "note": "Keep the same rack and shelf numbering all season. Update the catalog if a bin moves.",
+        "presets": [
+          {
+            "key": "hand-props-bin",
+            "label": "Hand props · R01-S03-B02",
+            "values": {
+              "rackNumber": 1,
+              "shelfNumber": 3,
+              "binNumber": 2,
+              "category": "handprops",
+              "itemNumber": 14,
+              "itemQuantity": 14,
+              "labelsPerSheet": 12
+            }
+          },
+          {
+            "key": "furniture-rack",
+            "label": "Furniture · R03-S01-B02",
+            "values": {
+              "rackNumber": 3,
+              "shelfNumber": 1,
+              "binNumber": 2,
+              "category": "furniture",
+              "itemNumber": 7,
+              "itemQuantity": 7,
+              "labelsPerSheet": 10
+            }
+          },
+          {
+            "key": "lighting-shelf",
+            "label": "Lighting · R02-S01-B04",
+            "values": {
+              "rackNumber": 2,
+              "shelfNumber": 1,
+              "binNumber": 4,
+              "category": "lighting",
+              "itemNumber": 3,
+              "itemQuantity": 6,
+              "labelsPerSheet": 8
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "rackNumber",
+            "label": "Rack number",
+            "type": "number",
+            "default": 1,
+            "min": 1,
+            "max": 99,
+            "step": 1
+          },
+          {
+            "key": "shelfNumber",
+            "label": "Shelf number",
+            "type": "number",
+            "default": 3,
+            "min": 1,
+            "max": 99,
+            "step": 1
+          },
+          {
+            "key": "binNumber",
+            "label": "Bin number",
+            "type": "number",
+            "default": 2,
+            "min": 1,
+            "max": 99,
+            "step": 1
+          },
+          {
+            "key": "category",
+            "label": "Category",
+            "type": "select",
+            "default": "handprops",
+            "options": [
+              {
+                "value": "furniture",
+                "label": "Furniture (FURN)"
+              },
+              {
+                "value": "lighting",
+                "label": "Lighting (LIGHT)"
+              },
+              {
+                "value": "handprops",
+                "label": "Hand props (HAND)"
+              },
+              {
+                "value": "costume",
+                "label": "Costume (COST)"
+              },
+              {
+                "value": "setdressing",
+                "label": "Set dressing (SET)"
+              },
+              {
+                "value": "paper",
+                "label": "Paper props (PAPR)"
+              }
+            ]
+          },
+          {
+            "key": "itemNumber",
+            "label": "Item number",
+            "type": "number",
+            "default": 14,
+            "min": 1,
+            "max": 999,
+            "step": 1
+          },
+          {
+            "key": "itemQuantity",
+            "label": "Labels to print",
+            "type": "number",
+            "default": 14,
+            "min": 1,
+            "max": 999,
+            "step": 1
+          },
+          {
+            "key": "labelsPerSheet",
+            "label": "Labels per sheet",
+            "type": "number",
+            "default": 12,
+            "min": 1,
+            "max": 60,
+            "step": 1
+          }
+        ],
+        "compute": "var rack=Math.max(1,Math.min(99,Math.round(Number(v.rackNumber))));var shelf=Math.max(1,Math.min(99,Math.round(Number(v.shelfNumber))));var bin=Math.max(1,Math.min(99,Math.round(Number(v.binNumber))));var item=Math.max(1,Math.min(999,Math.round(Number(v.itemNumber))));var qty=Math.max(1,Math.round(Number(v.itemQuantity)));var perSheet=Math.max(1,Math.round(Number(v.labelsPerSheet)));var map={furniture:['FURN',1],lighting:['LIGHT',2],handprops:['HAND',3],costume:['COST',4],setdressing:['SET',5],paper:['PAPR',6]};var entry=map[v.category]||map.handprops;var prefix=entry[0];var catIndex=entry[1];function pad(n,w){var s=String(n);while(s.length<w){s='0'+s;}return s;}var binCode='R'+pad(rack,2)+'-S'+pad(shelf,2)+'-B'+pad(bin,2);var tagCode=prefix+'-'+binCode+'-'+pad(item,3);var numericId=catIndex*100000000+rack*1000000+shelf*10000+bin*1000+item;var labelsNeeded=Math.ceil(qty/perSheet);return {tagCode:tagCode,binCode:binCode,numericId:numericId,labelsNeeded:labelsNeeded,rackNumber:rack,shelfNumber:shelf,binNumber:bin,categoryIndex:catIndex,itemNumber:item,itemQuantity:qty};",
+        "results": [
+          {
+            "key": "tagCode",
+            "label": "Prop tag",
+            "format": "text",
+            "sub": "Category + rack-shelf-bin + item number"
+          },
+          {
+            "key": "binCode",
+            "label": "Bin location",
+            "format": "text",
+            "sub": "Rack, shelf and bin code"
+          },
+          {
+            "key": "numericId",
+            "label": "Numeric ID",
+            "format": "integer",
+            "sub": "Sortable ID for the catalog"
+          },
+          {
+            "key": "labelsNeeded",
+            "label": "Label sheets",
+            "format": "integer",
+            "sub": "Labels to print ÷ labels per sheet"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "rackNumber",
+            "label": "Rack number",
+            "format": "integer"
+          },
+          {
+            "key": "shelfNumber",
+            "label": "Shelf number",
+            "format": "integer"
+          },
+          {
+            "key": "binNumber",
+            "label": "Bin number",
+            "format": "integer"
+          },
+          {
+            "key": "categoryIndex",
+            "label": "Category index",
+            "format": "integer"
+          },
+          {
+            "key": "itemQuantity",
+            "label": "Labels to print",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.labelsPerSheet < 4",
+            "level": "info",
+            "text": "A low label count per sheet wastes paper. Group several prop codes onto one print run."
+          },
+          {
+            "when": "v.itemNumber > 99",
+            "level": "info",
+            "text": "The item number uses three digits. Check that older tags in the same bin do not collide with the new sequence."
+          },
+          {
+            "when": "m.labelsNeeded > 0",
+            "level": "ok",
+            "text": "Print one label for the prop, one for the bin and one for the loan slip so all three codes match."
+          },
+          {
+            "when": "v.rackNumber > 0",
+            "level": "ok",
+            "text": "Record the tag in the register and use the same code in the photo filename."
+          }
+        ],
+        "copy": {
+          "title": "SHELFCUE — PROP TAG CODE",
+          "lines": [
+            "Rack {rackNumber} · shelf {shelfNumber} · bin {binNumber} · item {itemNumber}",
+            "Bin location: {binCode}",
+            "Prop tag: {tagCode}",
+            "Numeric ID: {numericId} · label sheets needed: {labelsNeeded}"
+          ],
+          "footer": "Use the same code on the prop, the bin label and the loan slip."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "prop inventory spreadsheet template",
+    "school theatre prop list",
+    "prop storage bin labels",
+    "prop loan deposit calculator",
+    "theatre prop catalog template",
+    "props cupboard inventory sheet",
+    "school drama props tracker",
+    "prop build vs rent calculator",
+    "prop rack bin labeling system",
+    "community theatre props list",
+    "classroom prop inventory template",
+    "theatre prop photo catalog",
+    "prop return deposit tracker",
+    "storage bin capacity planner",
+    "drama department prop inventory"
+  ],
+  "guides": [
+    "prop-cupboard-photo-inventory",
+    "prop-loan-deposit-build-rent"
+  ]
+}
